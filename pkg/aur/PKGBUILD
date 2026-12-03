@@ -1,4 +1,4 @@
-# Maintainer: Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 pkgname=nodejs-sebastienrousseau-stylelint-config
 pkgver=0.0.10
 pkgrel=1

@@ -2,16 +2,16 @@ node-sebastienrousseau-stylelint-config (0.0.10-1) unstable; urgency=medium
 
   * Release 0.0.10.
 
- -- Sebastien Rousseau <sebastian.rousseau@gmail.com>  Thu, 26 Nov 2026 00:00:00 +0000
+ -- Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>  Thu, 26 Nov 2026 00:00:00 +0000
 
 node-sebastienrousseau-stylelint-config (0.0.9-1) unstable; urgency=medium
 
   * Release 0.0.9.
 
- -- Sebastien Rousseau <sebastian.rousseau@gmail.com>  Mon, 16 Nov 2026 00:00:00 +0000
+ -- Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>  Mon, 16 Nov 2026 00:00:00 +0000
 
 node-sebastienrousseau-stylelint-config (0.0.7-1) unstable; urgency=medium
 
   * Initial packaging.
 
- -- Sebastien Rousseau <sebastian.rousseau@gmail.com>  Fri, 11 Sep 2026 00:00:00 +0000
+ -- Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>  Fri, 11 Sep 2026 00:00:00 +0000
