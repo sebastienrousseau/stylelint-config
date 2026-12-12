@@ -20,7 +20,7 @@ permissions:
 jobs:
   publish:
     name: Release
-    uses: sebastienrousseau/config/.github/workflows/reusable-publish.yml@5781e7c24e8e0f90bf0411f05862341a22e9af45 # main
+    uses: sebastienrousseau/config/.github/workflows/reusable-publish.yml@f63147b33730ea441883435a0c06323db82ecbb5 # main
     permissions:
       contents: read
       id-token: write
