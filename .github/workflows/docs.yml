@@ -18,7 +18,7 @@ permissions:
 jobs:
   docs:
     name: Build and deploy
-    uses: sebastienrousseau/config/.github/workflows/reusable-docs.yml@f63147b33730ea441883435a0c06323db82ecbb5 # main
+    uses: sebastienrousseau/config/.github/workflows/reusable-docs.yml@991443fb00eed46d081c77a5a0d86b2a5c08d161 # main
     permissions:
       contents: read
       pages: write
