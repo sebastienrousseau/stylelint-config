@@ -7,8 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- CI checks that the README keeps the portfolio template's sections.
+
+### Changed
+
+- The README follows the portfolio template, and its logo comes from cloudcdn.pro.
+
 ### Fixed
 
+- `stylelint-config-standard` is a declared peer dependency, so npm installs it.
+  Without it Stylelint could not load the rules. The install steps name it for
+  package managers that do not install peers.
+- The documentation no longer lists indentation and quote rules. They were
+  removed in 0.0.7.
 - The documentation header no longer shows a second search button that did
   nothing: the site's security policy blocks its inline script. The working
   search button, Ctrl+K and Cmd+K are unchanged.

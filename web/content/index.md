@@ -49,7 +49,7 @@ cta_secondary: "Reference Guide"
 start_h: "Start with one command"
 start_lead: "Install with your favourite package manager and extend in seconds."
 snippet_caption: "Install @sebastienrousseau/stylelint-config"
-snippet_code: "npm install --save-dev @sebastienrousseau/stylelint-config"
+snippet_code: "npm install --save-dev @sebastienrousseau/stylelint-config stylelint stylelint-config-standard"
 features_h: "Key capabilities"
 features_lead: "Engineered for consistency, performance, and strict typing."
 f1_h: "Zero Runtime Dependencies"
@@ -103,13 +103,13 @@ Install the configuration as a development dependency using your preferred packa
 
 ```bash
 # Using npm
-npm install --save-dev @sebastienrousseau/stylelint-config
+npm install --save-dev @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 
 # Using pnpm
-pnpm add -D @sebastienrousseau/stylelint-config
+pnpm add -D @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 
 # Using yarn
-yarn add -D @sebastienrousseau/stylelint-config
+yarn add -D @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 ```
 
 For advanced package manager configurations and offline workflows, consult our [Installation Guide](installation/).
@@ -134,7 +134,7 @@ Execute Stylelint directly or configure standard quality scripts in your `packag
 npx stylelint "**/*.css"
 ```
 
-Lint stylesheets for invalid properties, selector specificity issues, and formatting violations.
+Lint stylesheets for invalid properties, and selector specificity issues.
 
 <hr class="divider" />
 

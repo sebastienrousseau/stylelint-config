@@ -20,8 +20,6 @@ This directory provides runnable, standalone examples covering **100% of the fun
 - [x] **Standard Preset Base**: Extends stylelint-config-standard baseline
 - [x] **Hex Code Length**: Enforces short 3-character hex color codes (`color-hex-length: short`)
 - [x] **Named Color Prohibition**: Prohibits named colors in favor of deterministic hex tokens
-- [x] **Indentation Control**: Enforces strict 2-space CSS rule indentation
-- [x] **Quote Consistency**: Enforces double quotes throughout stylesheet properties
 - [x] **Dual Packaging**: Full interoperability across CommonJS (`.cjs`, `.js`) and ECMAScript Modules (`.mjs`).
 
 ---

@@ -62,25 +62,25 @@ Install `@sebastienrousseau/stylelint-config` as a development dependency using 
 ## npm
 
 ```bash
-npm install --save-dev @sebastienrousseau/stylelint-config
+npm install --save-dev @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 ```
 
 ## pnpm
 
 ```bash
-pnpm add -D @sebastienrousseau/stylelint-config
+pnpm add -D @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 ```
 
 ## yarn
 
 ```bash
-yarn add -D @sebastienrousseau/stylelint-config
+yarn add -D @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 ```
 
 ## bun
 
 ```bash
-bun add -d @sebastienrousseau/stylelint-config
+bun add -d @sebastienrousseau/stylelint-config stylelint stylelint-config-standard
 ```
 
 ## From Source

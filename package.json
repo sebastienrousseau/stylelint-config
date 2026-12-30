@@ -50,7 +50,8 @@
     "fuzz": "node fuzz/fuzz_config.js"
   },
   "peerDependencies": {
-    "stylelint": ">=16.0.0"
+    "stylelint": ">=16.0.0",
+    "stylelint-config-standard": ">=36.0.0"
   },
   "devDependencies": {
     "@sebastienrousseau/config-kit": "^0.0.12",
